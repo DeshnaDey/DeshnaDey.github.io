@@ -459,15 +459,16 @@ const DATA = {
     }
   ],
   "experience": [
+    {"id":"exp0","current":true,"date":"Jun 2026 – Present","title":"Research Intern","company":"Indian Institute of Technology Madras","sub":"Research Internship · Computational Biology","desc":"Research on enzyme function prediction from protein sequence using protein language models and genomic context. Built a transformer encoder over 11-gene genomic neighbourhood windows with ESM-2 embeddings across 12,396 windows and 20 prokaryotic organisms, reaching macro-F1 0.725, micro-F1 0.848 and P@1 0.948. Showed that neighbourhood context improves EC prediction over a context-blind baseline, and lifted macro-F1 from 0.58 to 0.73 versus a single-protein model.","badge":"Current"},
     {
       "id": "exp1",
-      "current": true,
-      "date": "Mar 2026 – Present",
+      "current": false,
+      "date": "Mar 2026 – May 2026",
       "title": "Intern",
       "company": "Dattamsha Data Labs",
       "sub": "Internship · Remote, Chennai",
       "desc": "Software development intern focused on Data Analytics. Working on real-world data pipelines and analytics solutions in a remote capacity from Chennai.",
-      "badge": "Current"
+      "badge": "Internship"
     },
     {
       "id": "exp2",
@@ -807,14 +808,14 @@ function initBars() {
   window._barObs = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (e.isIntersecting) {
-        e.target.style.transform = `scaleX(${parseFloat(e.target.dataset.width)})`;
+        e.target.firstElementChild.style.transform = `scaleX(${parseFloat(e.target.firstElementChild.dataset.width)})`;
         window._barObs.unobserve(e.target);
       }
     });
   }, { threshold: 0 });
   document.querySelectorAll('.bar-fill').forEach(f => {
     f.style.transform = 'scaleX(0)';
-    window._barObs.observe(f);
+    window._barObs.observe(f.parentElement);
   });
 }
 
