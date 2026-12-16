@@ -1,14 +1,14 @@
 // All portfolio content. Written by edit.html on deploy; safe to edit by hand.
 // If you edit by hand, also raise _updated so older browser drafts are ignored.
 const DATA = {
-  "_updated": 1797385410257,
+  "_updated": 1797389171966,
   "_pw": "pbkdf2$600000$a3f496b95888dd4da0b3ac63bb106542$c781c76b6f4981e0e31d4b3d62b3920e46a722bbba79e41a9fbf08b3fcdb06e5",
   "photo": "photo.jpg",
   "about": [
     "I am a student deeply interested in building impactful <strong>machine learning and deep learning solutions</strong>, with a strong inclination toward Python-driven, data-centric projects that solve real-world problems. I enjoy not only developing technical solutions, but also shaping ideas end-to-end, right from problem statements to pitch decks and presentations.",
     "What motivates me most is seeing ideas come to life. I'm particularly driven by work that creates meaningful <strong>social impact</strong>, especially in areas such as women's safety and security, education, and support for underprivileged communities.",
     "Alongside my technical interests, I actively enjoy <strong>public speaking, content writing, debates, and collaborative discussions</strong>, skills that help me communicate ideas clearly and confidently.",
-    "I am confident in Python, ML/DL, and Transformer-based models, and I'm actively working on becoming more structured and consistent in my project and hackathon journey. I'm always open to collaborating on meaningful AI projects and exploring internship or early-career opportunities."
+    "Most recently, I completed a <strong>research internship at IIT Madras</strong>, building Transformer models that predict enzyme function from protein sequences. Before that, I interned at Dattamsha, where I worked on an LLM-powered employee analytics platform. Alongside this, I've built full-stack AI projects such as Medico Me, Shooting Star and Silent Stage. I'm now looking for <strong>internship and early-career roles in AI/ML and software development</strong>, and I'm always open to collaborating on meaningful AI projects."
   ],
   "skills": {
     "Languages": [
@@ -40,48 +40,48 @@ const DATA = {
   "proficiency": [
     {
       "label": "Python",
-      "value": 85
+      "value": 90
+    },
+    {
+      "label": "Deep Learning / ML Frameworks",
+      "value": 88
+    },
+    {
+      "label": "Generative AI",
+      "value": 86
+    },
+    {
+      "label": "Project Engineering",
+      "value": 82
+    },
+    {
+      "label": "Data Analytics",
+      "value": 80
     },
     {
       "label": "SQL",
       "value": 78
-    },
-    {
-      "label": "Deep Learning / ML Frameworks",
-      "value": 72
-    },
-    {
-      "label": "Generative AI",
-      "value": 65
-    },
-    {
-      "label": "Project Engineering",
-      "value": 75
-    },
-    {
-      "label": "Data Analytics",
-      "value": 70
     }
   ],
   "experience": [
     {
       "id": "exp0",
-      "current": true,
-      "date": "Jun 2026 – Present",
+      "current": false,
+      "date": "May 2026 – Oct 2026",
       "title": "Research Intern",
       "company": "Indian Institute of Technology Madras",
       "sub": "Research Internship · Computational Biology",
       "desc": "Research on enzyme function prediction from protein sequence using protein language models and genomic context. Built a transformer encoder over 11-gene genomic neighbourhood windows with ESM-2 embeddings across 12,396 windows and 20 prokaryotic organisms, reaching macro-F1 0.725, micro-F1 0.848 and P@1 0.948. Showed that neighbourhood context improves EC prediction over a context-blind baseline, and lifted macro-F1 from 0.58 to 0.73 versus a single-protein model.",
-      "badge": "Current"
+      "badge": "Research"
     },
     {
       "id": "exp1",
       "current": false,
       "date": "Mar 2026 – May 2026",
-      "title": "Intern",
+      "title": "Software Developer Intern",
       "company": "Dattamsha Data Labs",
       "sub": "Internship · Remote, Chennai",
-      "desc": "Software development intern focused on Data Analytics. Working on real-world data pipelines and analytics solutions in a remote capacity from Chennai.",
+      "desc": "Software development intern focused on Data Analytics. Worked on real-world data pipelines and analytics solutions in a remote capacity from Chennai.",
       "badge": "Internship"
     },
     {
@@ -174,6 +174,17 @@ const DATA = {
       "fileName": "cisco-networking-devices.webp"
     },
     {
+      "id": "cert3",
+      "title": "Threx Hackathon",
+      "issuer": "Networking Nexus",
+      "date": "Issued Jan 2026",
+      "abbr": "✶",
+      "skills": [
+        "Hackathon",
+        "Problem Solving"
+      ]
+    },
+    {
       "id": "cert1",
       "title": "Applied Machine Learning with Generative AI",
       "issuer": "National University of Singapore",
@@ -195,17 +206,6 @@ const DATA = {
         "Model Building",
         "Project Engineering"
       ]
-    },
-    {
-      "id": "cert3",
-      "title": "Threx Hackathon",
-      "issuer": "Networking Nexus",
-      "date": "Issued Jan 2026",
-      "abbr": "✶",
-      "skills": [
-        "Hackathon",
-        "Problem Solving"
-      ]
     }
   ],
   "projects": [
@@ -224,20 +224,6 @@ const DATA = {
       "live": "https://medico-me.vercel.app"
     },
     {
-      "id": "proj6",
-      "title": "Silent Stage",
-      "desc": "A proof-of-concept that makes live music more accessible to deaf and hard-of-hearing audiences. It transcribes audio with Whisper, rewrites it as ASL gloss, and replays body and hand landmarks from reference signing clips on a 3D avatar in the browser.",
-      "tags": [
-        "FastAPI",
-        "Whisper",
-        "MediaPipe",
-        "Three.js",
-        "Accessibility"
-      ],
-      "github": "https://github.com/DeshnaDey/Silent_stage",
-      "live": ""
-    },
-    {
       "id": "proj7",
       "title": "Shooting Star",
       "desc": "A space-themed adaptive learning platform. Pick a topic from a 3D constellation, take a test, and get analysed down to the exact subtopic you are weakest on, then step through an AI-generated concept visualisation before you retake it.",
@@ -249,6 +235,20 @@ const DATA = {
         "LLM"
       ],
       "github": "https://github.com/DeshnaDey/shooting-star",
+      "live": ""
+    },
+    {
+      "id": "proj6",
+      "title": "Silent Stage",
+      "desc": "A proof-of-concept that makes live music more accessible to deaf and hard-of-hearing audiences. It transcribes audio with Whisper, rewrites it as ASL gloss, and replays body and hand landmarks from reference signing clips on a 3D avatar in the browser.",
+      "tags": [
+        "FastAPI",
+        "Whisper",
+        "MediaPipe",
+        "Three.js",
+        "Accessibility"
+      ],
+      "github": "https://github.com/DeshnaDey/Silent_stage",
       "live": ""
     },
     {
