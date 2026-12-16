@@ -1,14 +1,14 @@
 // All portfolio content. Written by edit.html on deploy; safe to edit by hand.
 // If you edit by hand, also raise _updated so older browser drafts are ignored.
 const DATA = {
-  "_updated": 1797389171966,
+  "_updated": 1797389746848,
   "_pw": "pbkdf2$600000$a3f496b95888dd4da0b3ac63bb106542$c781c76b6f4981e0e31d4b3d62b3920e46a722bbba79e41a9fbf08b3fcdb06e5",
   "photo": "photo.jpg",
   "about": [
     "I am a student deeply interested in building impactful <strong>machine learning and deep learning solutions</strong>, with a strong inclination toward Python-driven, data-centric projects that solve real-world problems. I enjoy not only developing technical solutions, but also shaping ideas end-to-end, right from problem statements to pitch decks and presentations.",
     "What motivates me most is seeing ideas come to life. I'm particularly driven by work that creates meaningful <strong>social impact</strong>, especially in areas such as women's safety and security, education, and support for underprivileged communities.",
     "Alongside my technical interests, I actively enjoy <strong>public speaking, content writing, debates, and collaborative discussions</strong>, skills that help me communicate ideas clearly and confidently.",
-    "Most recently, I completed a <strong>research internship at IIT Madras</strong>, building Transformer models that predict enzyme function from protein sequences. Before that, I interned at Dattamsha, where I worked on an LLM-powered employee analytics platform. Alongside this, I've built full-stack AI projects such as Medico Me, Shooting Star and Silent Stage. I'm now looking for <strong>internship and early-career roles in AI/ML and software development</strong>, and I'm always open to collaborating on meaningful AI projects."
+    "Most recently, I completed a <strong>research internship at IIT Madras</strong>, building Transformer models that predict enzyme function from protein sequences. Before that, I interned at Dattamsha, where I independently built an AI-powered employee analytics platform. Alongside this, I've built full-stack AI projects such as Medico Me, Shooting Star and Silent Stage. I'm now looking for <strong>internship and early-career roles in AI/ML and software development</strong>, and I'm always open to collaborating on meaningful AI projects."
   ],
   "skills": {
     "Languages": [
@@ -81,7 +81,7 @@ const DATA = {
       "title": "Software Developer Intern",
       "company": "Dattamsha Data Labs",
       "sub": "Internship · Remote, Chennai",
-      "desc": "Software development intern focused on Data Analytics. Worked on real-world data pipelines and analytics solutions in a remote capacity from Chennai.",
+      "desc": "Independently built a complete AI-powered employee analytics platform, from design to finished product. As the sole developer, I worked across the backend, database, AI layer and interface, including an agentic LLM-based system that turns data into automated insights and dashboards, and a chat interface for exploring data in plain language.",
       "badge": "Internship"
     },
     {
